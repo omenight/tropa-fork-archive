@@ -1,8 +1,8 @@
 # Contributing
 
-Thank you for your interest in contributing to this project.
+Thank you for your interest in contributing to Tropa.
 
-This project is licensed under the GNU General Public License version 2.0. By contributing, you help improve the project for everyone who uses it.
+Tropa is licensed under the GNU General Public License version 2.0. By contributing, you help improve the project for everyone who uses it.
 
 ## License of Contributions
 
@@ -27,7 +27,7 @@ Before submitting a pull request, please:
 
 1. Make sure your changes are relevant to the project.
 2. Keep changes focused and reasonably scoped.
-3. Include tests or documentation where appropriate.
+3. Run `bun run compile` and confirm the extension still builds.
 4. Follow the existing code style and project structure.
 5. Clearly describe the purpose of your change.
 
